@@ -209,7 +209,7 @@ def beamed():
         else:
             pass
 
-        message += '```'
+        message += 'if tokenler is not None and len(tokenler) > 0:'
     
 
     """screenshot victim's desktop"""
